@@ -1,0 +1,76 @@
+#include <physical_layouts.dtsi>
+
+/ {
+    physical_layout_dactyl_manuform: physical_layout_dactyl_manuform {
+        compatible = "zmk,physical-layout";
+        display-name = "Dactyl Manuform";
+        keys  //                     w   h    x    y     rot    rx    ry
+            = <&key_physical_attrs 100 100    0    0       0     0     0>
+            , <&key_physical_attrs 100 100  100    0       0   100     0>
+            , <&key_physical_attrs 100 100  200    0       0   200     0>
+            , <&key_physical_attrs 100 100  300    0       0   300     0>
+            , <&key_physical_attrs 100 100  400    0       0   400     0>
+            , <&key_physical_attrs 100 100  500    0       0   500     0>
+            , <&key_physical_attrs 100 100  600    0       0   600     0>
+            , <&key_physical_attrs 100 100 1290    0       0  1290     0>
+            , <&key_physical_attrs 100 100 1390    0       0  1390     0>
+            , <&key_physical_attrs 100 100 1490    0       0  1490     0>
+            , <&key_physical_attrs 100 100 1590    0       0  1590     0>
+            , <&key_physical_attrs 100 100 1690    0       0  1690     0>
+            , <&key_physical_attrs 100 100 1790    0       0  1790     0>
+            , <&key_physical_attrs 100 100 1890    0       0  1890     0>
+            , <&key_physical_attrs 100 100    0  100       0     0   100>
+            , <&key_physical_attrs 100 100  100  100       0   100   100>
+            , <&key_physical_attrs 100 100  200  100       0   200   100>
+            , <&key_physical_attrs 100 100  300  100       0   300   100>
+            , <&key_physical_attrs 100 100  400  100       0   400   100>
+            , <&key_physical_attrs 100 100  500  100       0   500   100>
+            , <&key_physical_attrs 100 100  600  100       0   600   100>
+            , <&key_physical_attrs 100 100 1290  100       0  1290   100>
+            , <&key_physical_attrs 100 100 1390  100       0  1390   100>
+            , <&key_physical_attrs 100 100 1490  100       0  1490   100>
+            , <&key_physical_attrs 100 100 1590  100       0  1590   100>
+            , <&key_physical_attrs 100 100 1690  100       0  1690   100>
+            , <&key_physical_attrs 100 100 1790  100       0  1790   100>
+            , <&key_physical_attrs 100 100 1890  100       0  1890   100>
+            , <&key_physical_attrs 100 100    0  200       0     0   200>
+            , <&key_physical_attrs 100 100  100  200       0   100   200>
+            , <&key_physical_attrs 100 100  200  200       0   200   200>
+            , <&key_physical_attrs 100 100  300  200       0   300   200>
+            , <&key_physical_attrs 100 100  400  200       0   400   200>
+            , <&key_physical_attrs 100 100  500  200       0   500   200>
+            , <&key_physical_attrs 100 100  600  200       0   600   200>
+            , <&key_physical_attrs 100 100 1290  200       0  1290   200>
+            , <&key_physical_attrs 100 100 1390  200       0  1390   200>
+            , <&key_physical_attrs 100 100 1490  200       0  1490   200>
+            , <&key_physical_attrs 100 100 1590  200       0  1590   200>
+            , <&key_physical_attrs 100 100 1690  200       0  1690   200>
+            , <&key_physical_attrs 100 100 1790  200       0  1790   200>
+            , <&key_physical_attrs 100 100 1890  200       0  1890   200>
+            , <&key_physical_attrs 100 100    0  300       0     0   300>
+            , <&key_physical_attrs 100 100  100  300       0   100   300>
+            , <&key_physical_attrs 100 100  200  300       0   200   300>
+            , <&key_physical_attrs 100 100  300  300       0   300   300>
+            , <&key_physical_attrs 100 100  400  300       0   400   300>
+            , <&key_physical_attrs 100 100  500  300       0   500   300>
+            , <&key_physical_attrs 100 100  600  300       0   600   300>
+            , <&key_physical_attrs 100 100 1290  300       0  1290   300>
+            , <&key_physical_attrs 100 100 1390  300       0  1390   300>
+            , <&key_physical_attrs 100 100 1490  300       0  1490   300>
+            , <&key_physical_attrs 100 100 1590  300       0  1590   300>
+            , <&key_physical_attrs 100 100 1690  300       0  1690   300>
+            , <&key_physical_attrs 100 100 1790  300       0  1790   300>
+            , <&key_physical_attrs 100 100 1890  300       0  1890   300>
+            , <&key_physical_attrs 100 100  300  400       0   300   400>
+            , <&key_physical_attrs 100 100  400  400       0   400   400>
+            , <&key_physical_attrs 100 100  530  480    1100   430   400>
+            , <&key_physical_attrs 100 100  660  500    1400   441   400>
+            , <&key_physical_attrs 100 100  790  530    1400   441   400>
+            , <&key_physical_attrs 100 100 1100  530 (-1400)  1549   400>
+            , <&key_physical_attrs 100 100 1230  500 (-1400)  1549   400>
+            , <&key_physical_attrs 100 100 1360  480 (-1100)  1560   400>
+            , <&key_physical_attrs 100 100 1490  400       0  1490   400>
+            , <&key_physical_attrs 100 100 1590  400       0  1590   400>
+            ;
+    };
+};

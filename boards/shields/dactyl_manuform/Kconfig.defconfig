@@ -1,0 +1,81 @@
+if SHIELD_DACTYL_MANUFORM_LEFT
+
+# Name must be less than 16 characters long!
+config ZMK_KEYBOARD_NAME
+    default "Dactyl Manuform"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
+  default 1
+
+config BT_MAX_CONN
+  default 6
+
+config BT_MAX_PAIRED
+  default 6
+
+endif
+
+if SHIELD_DACTYL_MANUFORM_LEFT || SHIELD_DACTYL_MANUFORM_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+config ZMK_POINTING
+    default y
+
+endif
+
+if SHIELD_DACTYL_MANUFORM_DONGLE
+
+# Name must be less than 16 characters long!
+config ZMK_KEYBOARD_NAME
+    default "Dactyl Manuform"
+
+config ZMK_POINTING
+    default y
+
+config ZMK_SPLIT
+    default y
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+config ZMK_SPLIT_BLE_CENTRAL_PERIPHERALS
+  default 2
+
+config BT_MAX_CONN
+  default 7
+
+config BT_MAX_PAIRED
+  default 7
+
+endif
+
+# ---------------------
+# Kconfig for shield "dactyl_manuform_left" with board "nice_nano_v2"
+# ---------------------
+if BOARD_NICE_NANO_V2 && SHIELD_DACTYL_MANUFORM_LEFT
+
+config SPI
+    default y
+
+config PMW3610
+    default y
+
+endif
+
+# ---------------------
+# Kconfig for shield "dactyl_manuform_right" with board "nice_nano_v2"
+# ---------------------
+if BOARD_NICE_NANO_V2 && SHIELD_DACTYL_MANUFORM_RIGHT
+
+config SPI
+    default y
+
+config PMW3610
+    default y
+
+endif
